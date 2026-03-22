@@ -1,0 +1,229 @@
+<!--2572007 - Claresta Jesslyn Lokanata-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelBlog - 2572007</title>
+    <style>
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f4f8;
+            color: #333333;
+            margin: 0;
+            padding: 0;
+        }
+
+        .navbar {
+            width: 100%;
+            height: 60px;
+            display: flex;
+            background-color: #1a1a2e;
+            position: fixed;
+            top: 0;
+            z-index: 1000;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: #e94560;
+            font-weight: bold;
+            padding-left: 20px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 20px;
+            padding-right: 20px;
+        }
+
+        .nav-links a {
+            color: #cccccc;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .nav-links a:hover {
+            color: #e94560; 
+        }
+
+        .hero {
+            height: 300px;
+            margin-top: 60px; 
+            background-color: #16213e;
+            display: flex;
+            flex-direction: column;
+            justify-content: end;
+            padding-left: 50px;
+            padding-bottom: 30px;
+        }
+
+        .hero h1 {
+            color: white;
+            margin: 0;
+            font-size: 3rem;
+        }
+
+        .hero p {
+            color: #aaaaaa;
+            margin-top: 10px;
+        }
+
+        .layout {
+            max-width: 1100px;
+            margin: 40px auto;
+            display: flex;
+            gap: 30px;
+            padding: 0 20px;
+        }
+
+        .content {
+            flex: 1;
+        }
+
+        .sidebar {
+            width: 220px;
+            background-color: white;
+            padding: 20px;
+            height: fit-content;
+            position: sticky;
+            top: 80px; 
+            border-radius: 5px;
+            box-shadow: 0 2px 5px grey;
+        }
+
+        .underline-title {
+            border-bottom: 2px solid #e94560;
+            margin-bottom: 15px;
+            padding-bottom: 5px;
+            font-weight: bold;
+            color: #1a1a2e;
+        }
+
+        .sidebar-list {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 25px 0;
+            color: #555555;
+        }
+
+        .sidebar-list li {
+            margin-bottom: 8px;
+        }
+
+        .stats-text {
+            font-size: 0.9rem;
+            color: #555555;
+            line-height: 1.6;
+        }
+
+        .destination-card {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px grey;
+        }
+
+        .section-title {
+            border-bottom: 3px solid #e94560;
+            margin-bottom: 20px;
+            padding-bottom: 5px;
+            display: block;
+            font-size: 1.5rem;
+            font-weight: bold;
+            width: 100%;
+        }
+
+        .dest-name {
+            color: #e94560;
+            font-weight: bold;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        footer {
+            background-color: #1a1a2e;
+            color: #888888;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="navbar">
+        <div class="logo">✈ TravelBlog</div>
+        <div class="nav-links">
+            <a>Home</a>
+            <a>Destinations</a>
+            <a>Tips</a>
+            <a>About</a>
+        </div>
+    </div>
+
+    <div class="hero">
+        <h1>Explore the World 🌏</h1>
+        <p>Your journey begins here.</p>
+    </div>
+
+    <div class="layout">
+        <div class="content">
+            <div class="section-title">Top Destinations</div>
+            
+            <div class="destination-card">
+                <span class="dest-name">🗼 Paris, France</span>
+                <p>The city of lights and romance. Visit the Eiffel Tower, the Louvre, and enjoy world-class cuisine along the Seine River.</p>
+            </div>
+
+            <div class="destination-card">
+                <span class="dest-name">🏯 Kyoto, Japan</span>
+                <p>A city of ancient temples, zen gardens, and traditional geisha culture. Best visited during cherry blossom season in April.</p>
+            </div>
+
+            <div class="destination-card">
+                <span class="dest-name">🏝 Bali, Indonesia</span>
+                <p>A tropical paradise with stunning rice terraces, Hindu temples, volcanic mountains, and beautiful sandy beaches.</p>
+            </div>
+
+            <div class="section-title">Travel Tips</div>
+            <ul>
+                <li>Always carry a portable charger</li>
+                <li>Book accommodation at least 2 weeks in advance.</li>
+                <li>Learn a few basic phrases in the local language.</li>
+                <li>Keep copies of your important documents.</li>
+                <li>Travel light — you'll thank yourself later!</li>
+            </ul>
+
+            <div class="section-title">About the Author</div>
+            <p>Hi! I'm a travel enthusiast who has visited over 20 countries. This blog is my way of sharing the experiences, tips, and hidden gems I've discovered along the way.</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.</p>
+            <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidat non proident</p>
+            <p>Sunt in culpa officia deserunt mollit anim id est laborum. Nam libero tempore cum soluta nobis eligendi optio cumque nihil impedit.</p>
+        </div>
+
+        <div class="sidebar">
+            <div class="underline-title">Quick Links</div>
+            <ul class="sidebar-list">
+                <li>📍 Destinations</li>
+                <li>💡 Travel Tips</li>
+                <li>👤 About</li>
+            </ul>
+            <div class="underline-title">Stats</div>
+            <p class="stats-text">
+                🌍 Countries visited: 20+<br>
+                ✈ Flights taken: 80+<br>
+                📸 Photos taken: 5000+
+            </p>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2572007 - Claresta Jesslyn Lokanata
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!--2572007 - Claresta Jesslyn Lokanata-->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>CreditCard - 2572007</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f0f4f8;
+        }
+
+        .card-container {
+            width: 400px;
+            height: 250px;
+            background-color: #1e2761;
+            border-radius: 15px;
+            position: relative; 
+            overflow: hidden;
+            color: white;
+            font-family: 'Times New Roman', Times, serif;
+            box-shadow: 0 10px 20px gray;
+        }
+
+        .bank-name {
+            position: absolute;
+            top: 20px;
+            left: 25px;
+            font-weight: bold;
+            font-size: 20px;
+            letter-spacing: 2px;
+        }
+
+        .chip {
+            position: absolute;
+            top: 25px;
+            right: 30px;
+            width: 50px;
+            height: 40px;
+            background-color: #f5d061; 
+            border-radius: 8px;
+        }
+
+        .card-number {
+            position: absolute;
+            top: 110px;
+            left: 25px;
+            font-size: 24px;
+            letter-spacing: 4px;
+            font-family: 'Courier New', Courier, monospace;
+        }
+
+        .circle-decoration {
+            position: absolute;
+            width: 160px;
+            height: 160px;
+            background-color: #ffffff1a;
+            border-radius: 50%;
+            bottom: -50px;
+            left: 20px;
+        }
+
+        .circle-decoration-2 {
+            position: absolute;
+            width: 220px;
+            height: 220px;
+            background-color: #ffffff1a;
+            border-radius: 50%;
+            top: -50px;
+            right: -60px;
+        }
+
+        .bottom-details {
+            position: absolute;
+            bottom: 25px;
+            left: 25px;
+            right: 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+        }
+
+        .label {
+            font-size: 10px;
+            text-transform: uppercase;
+            margin-bottom: 2px;
+            color: #c9cfd6;
+        }
+
+        .value {
+            font-size: 15px;
+            font-weight: bold;
+        }
+
+        .card-holder {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .expires {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .visa-logo {
+            font-style: italic;
+            font-weight: bold;
+            font-size: 22px;
+            margin-left: 10px;
+        }
+
+        .expiry-wrapper {
+            display: flex;
+            align-items: flex-end;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card-container">
+        <div class="bank-name">MYBANK</div>
+
+        <div class="chip"></div>
+
+        <div class="card-number">4521 &bull;&bull;&bull;&bull; &bull;&bull;&bull;&bull; 8834</div>
+
+        <div class="bottom-details">
+            <div class="card-holder">
+                <div class="label">CARD HOLDER</div>
+                <div class="value">CLARESTA JESSLYN</div>
+            </div>
+
+            <div class="expiry-wrapper">
+                <div class="expires">
+                    <div class="label">EXPIRES</div>
+                    <div class="value">12/28</div>
+                </div>
+                <div class="visa-logo">VISA</div>
+            </div>
+        </div>
+        <div class="circle-decoration"></div>
+        <div class="circle-decoration-2"></div>
+    </div>
+
+</body>
+</html>
